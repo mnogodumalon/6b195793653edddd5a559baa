@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "Lehrkräfte": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "aktiv"
+      ],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne numerische Felder, daher keine Formeln; aktiv ist standardmäßig true."
+    },
+    "Probestundenzeiten": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es sich um reine Stammdaten ohne numerische Felder handelt, und kein Standardwert ist eindeutig."
+    },
+    "Sperrzeiten": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "startdatum",
+        "enddatum"
+      ],
+      "computed_keys": [
+        "_sperrzeit_dauer_tage"
+      ],
+      "reason": "Von/Bis bilden ein Datumspaar, daher wird die Dauer in Tagen als virtueller Wert für die Zusammenfassung berechnet; es gibt kein Dauerfeld und keinen Preis."
+    },
+    "Probestunden buchen": {
+      "placeholders_set": 9,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da das Formular nur Buchungsdaten ohne numerische Felder oder Datumspaare enthält."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "pages": {
+    "en": {
+      "Aktuell sind keine Probestunden gebucht — neue Buchungen erscheinen hier automatisch.": "No trial lessons currently booked — new bookings will appear here automatically.",
+      "Alles ausgewertet — nächste Probestunde: {0} am {1}": "All evaluated — next trial lesson: {0} on {1}",
+      "Alles ausgewertet.": "All evaluated.",
+      "Als stattgefunden markieren": "Mark as held",
+      "Anstehend": "Upcoming",
+      "Anstehende Sperrzeiten": "Upcoming blocked times",
+      "Gehalten, aber noch kein Vertrag": "Held, but no contract yet",
+      "Heute kommen {0} zur Probestunde.": "{0} coming for a trial lesson today.",
+      "Jetzt auswerten": "Evaluate now",
+      "Keine Ferien oder Feiertage hinterlegt.": "No holidays or public holidays on file.",
+      "Lehrkraft anlegen": "Add teacher",
+      "Nächste Probestunde: {0} bei {1} am {2}.": "Next trial lesson: {0} with {1} on {2}.",
+      "Probestunde auswerten": "Evaluate trial lesson",
+      "Sperrzeit eintragen": "Add blocked time",
+      "Vertrag ist zustande gekommen": "Contract concluded",
+      "Vertrag offen": "Contract pending",
+      "Vertrag ✓": "Contract ✓",
+      "Vertragsquote": "Contract rate",
+      "{0} ({1}, {2}): Probestunde ist vorbei — hat sie stattgefunden?": "{0} ({1}, {2}): Trial lesson is over — did it take place?",
+      "{0} warten noch auf die Auswertung.": "{0} still awaiting evaluation.",
+      "{0}: {1} sind vorbei, aber noch nicht ausgewertet.": "{0}: {1} are over but not yet evaluated.",
+      "Öffnen": "Open"
+    }
+  },
+  "v": 1
+}
